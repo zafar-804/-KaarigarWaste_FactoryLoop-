@@ -1,0 +1,6 @@
+{
+  "name": "KaarigarWaste — FactoryLoop",
+  "description": "B2B commercial scrap and industrial recycling marketplace for Karachi factories, verified recyclers, reverse bidding, weighbridge receipts, and ESG diversion reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
